@@ -2,9 +2,9 @@
   srcname: sleek
   binname: sleek
   visiblename: sleek
-  version: 2.1.0
-  origversion: 2.1.0-1
-  status: outdated
+  version: 2.2.0
+  origversion: 2.2.0-1
+  status: newest
   summary: Todo manager based on the todo.txt syntax for Linux, free and open-source (FOSS)
   maintainers:
     - ransome@aur
@@ -16,8 +16,8 @@
   srcname: sleek-bin
   binname: sleek-bin
   visiblename: sleek-bin
-  version: 2.1.1
-  origversion: 2.1.1-1
+  version: 2.2.0
+  origversion: 2.2.0-1
   status: newest
   summary: An open-source (FOSS) todo manager based on the todo.txt syntax.
   maintainers:
@@ -86,6 +86,17 @@
     - xrelkd@github
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: sleek
+  visiblename: sleek
+  version: 0.5.0
+  origversion: null
+  status: outdated
+  summary: CLI tool for formatting SQL
+  maintainers:
+    - xrelkd@github
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: sleek
   visiblename: sleek
@@ -111,7 +122,7 @@
   subrepo: extras
   binname: sleek
   visiblename: sleek
-  version: 2.1.1
+  version: 2.2.0
   origversion: null
   status: newest
   licenses:
