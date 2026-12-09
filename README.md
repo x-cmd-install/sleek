@@ -37,7 +37,7 @@ Total: **8,012** lines of code across **15** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 279 · **Forks**: 22 · **Open issues**: 27 · **Contributors**: 3
+- **Stars**: 280 · **Forks**: 22 · **Open issues**: 27 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **8,012** lines of code across **15** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-18 | 4 | 3 | 10 | 2 | 6 | 70 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-19 | 4 | 3 | 10 | 2 | 6 | 70 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for sleek lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:06:41Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:13:16Z._
