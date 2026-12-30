@@ -47,18 +47,27 @@ Total: **8,012** lines of code across **15** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 4 | 3 | 10 | 2 | 6 | 70 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 4 | 3 | 10 | 2 | 6 | 70 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [sleek-sql-0.2.3.vsix](https://github.com/nrempel/sleek/releases/download/vscode-v0.2.3/sleek-sql-0.2.3.vsix) | 521.6 KiB | `other` |
+
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/sleek). **5** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.5.0` | ⚠️ outdated |
+| Nix unstable | `0.5.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -69,4 +78,4 @@ Install metadata for sleek lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:45:30Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:16:01Z._
