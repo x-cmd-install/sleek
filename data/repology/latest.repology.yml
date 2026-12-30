@@ -127,3 +127,29 @@
   status: newest
   licenses:
     - MIT
+- repo: vaur
+  srcname: sleek
+  binname: sleek
+  visiblename: sleek
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: newest
+  summary: Todo manager based on the todo.txt syntax for Linux, free and open-source (FOSS)
+  maintainers:
+    - ransome@aur
+    - warmwaffles@aur
+    - lezurex@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: sleek-bin
+  binname: sleek-bin
+  visiblename: sleek-bin
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: newest
+  summary: An open-source (FOSS) todo manager based on the todo.txt syntax.
+  maintainers:
+    - zxp19821005@aur
+  licenses:
+    - MIT
